@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ZenMitra - Video Resources</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#6d7a70",
+                        "tertiary-fixed": "#ffdbcb",
+                        "secondary-fixed-dim": "#7ad9a4",
+                        "inverse-surface": "#27332d",
+                        "surface-dim": "#d0ddd4",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#deece2",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#96f6bf",
+                        "surface-container-highest": "#d8e6dd",
+                        "on-tertiary-container": "#4b3328",
+                        "tertiary-fixed-dim": "#e3bfaf",
+                        "on-primary-container": "#004226",
+                        "surface-tint": "#006d42",
+                        "surface": "#effdf3",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#d8e6dd",
+                        "surface-container": "#e3f1e8",
+                        "primary-container": "#39b77a",
+                        "secondary": "#006d44",
+                        "on-secondary-container": "#007147",
+                        "tertiary": "#74584b",
+                        "inverse-primary": "#64dd9c",
+                        "primary-fixed": "#81fab6",
+                        "on-surface": "#121e19",
+                        "on-tertiary-fixed": "#2a170d",
+                        "secondary-container": "#93f3bc",
+                        "on-primary-fixed": "#002111",
+                        "surface-bright": "#effdf3",
+                        "primary": "#006d42",
+                        "background": "#effdf3",
+                        "inverse-on-surface": "#e6f4eb",
+                        "on-tertiary-fixed-variant": "#5a4135",
+                        "on-secondary-fixed-variant": "#005232",
+                        "outline-variant": "#bccabe",
+                        "on-primary-fixed-variant": "#005231",
+                        "on-background": "#121e19",
+                        "on-surface-variant": "#3d4a41",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#e9f7ee",
+                        "primary-fixed-dim": "#64dd9c",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#bd9b8c",
+                        "on-secondary-fixed": "#002111"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section": "64px",
+                        "lg": "24px",
+                        "xs": "4px",
+                        "xl": "40px",
+                        "gutter": "20px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "80px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "60px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #F7FBF8; }
+        .bento-shadow { box-shadow: 0 8px 30px rgba(35, 70, 50, 0.06); }
+        .bento-shadow-hover:hover { box-shadow: 0 12px 40px rgba(35, 70, 50, 0.1); transform: translateY(-4px); }
+        .chip { background-color: rgba(57, 183, 122, 0.15); color: #006d42; }
+    </style>
+</head>
+<body class="text-on-surface overflow-x-hidden min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 bg-surface/80 backdrop-blur-md shadow-[0_8px_30px_rgba(35,70,50,0.06)]">
+<div class="flex items-center gap-4">
+<img alt="ZenMitra Logo" class="h-10 w-10 rounded-lg object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbIAAwGkSPRiEcMvQtaS9dElJleGDsLS-cYn87wCjT1anvMb6mUmK0lJ-pAQJsFOBlRf8gL4XfhaJjZYR3LP77Dlhnjad7wAkWi3DZ7Lrvvwte9jgevQScpoc7Ruq0tXMTUaBfH0hW8v3e8xcGCf8kyWPFk_jHEKF9bbqpkMTBDarQ62gnnbiA9TUYqRs0YfJJvnXW2fwqpRfB8FvCSgV0NNcOaF16s5wumMf9-cNPF8LZowEHPTt_"/>
+<span class="font-headline-md text-headline-md font-bold text-primary hidden md:block">ZenMitra</span>
+</div>
+<div class="hidden md:flex gap-8">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">AI Support</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Sessions</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Music</a>
+<a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary" href="#">Resources</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Mood</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden md:flex items-center justify-center h-10 w-10 text-on-surface-variant hover:text-primary rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="language">language</span>
+</button>
+<button class="hidden md:flex items-center justify-center h-10 w-10 text-on-surface-variant hover:text-primary rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="emergency_home">emergency_home</span>
+</button>
+<button class="hidden md:block font-label-md text-label-md text-primary hover:bg-surface-container-high px-4 py-2 rounded-lg transition-colors">Sign In</button>
+<button class="bg-primary-container text-white font-label-md text-label-md px-6 py-2.5 rounded-[14px] hover:scale-[1.02] transition-transform duration-300 ease-out shadow-sm">Get Started</button>
+</div>
+</nav>
+<!-- Main Canvas -->
+<main class="flex-grow pt-[120px] pb-section px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto w-full">
+<!-- Header & Search -->
+<header class="mb-12 text-center md:text-left flex flex-col md:flex-row justify-between items-end gap-6">
+<div class="max-w-2xl">
+<h1 class="font-display-lg text-display-lg md:text-[48px] text-[36px] leading-tight text-on-surface mb-4">Explore tools for a <span class="text-primary-container">healthier mind.</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Curated video practices to help you find balance, focus, and calm in your daily life.</p>
+</div>
+<div class="w-full md:w-96 relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline-variant group-focus-within:text-primary transition-colors">search</span>
+<input class="w-full bg-[#E7F6ED] border-2 border-transparent focus:border-primary-container rounded-[16px] py-4 pl-12 pr-4 font-body-md text-body-md text-on-surface placeholder:text-outline-variant outline-none transition-all duration-300" placeholder="Search meditations, breathing..." type="text"/>
+</div>
+</header>
+<!-- Categories -->
+<div class="flex flex-wrap gap-3 mb-section">
+<button class="chip px-6 py-2.5 rounded-full font-label-md text-label-md border border-primary-container/30 hover:bg-primary-container hover:text-white transition-all duration-300">All</button>
+<button class="bg-surface-container-lowest text-on-surface-variant px-6 py-2.5 rounded-full font-label-md text-label-md shadow-sm hover:shadow-md border border-surface-variant transition-all duration-300">Meditation</button>
+<button class="bg-surface-container-lowest text-on-surface-variant px-6 py-2.5 rounded-full font-label-md text-label-md shadow-sm hover:shadow-md border border-surface-variant transition-all duration-300">Stress</button>
+<button class="bg-surface-container-lowest text-on-surface-variant px-6 py-2.5 rounded-full font-label-md text-label-md shadow-sm hover:shadow-md border border-surface-variant transition-all duration-300">Anxiety</button>
+<button class="bg-surface-container-lowest text-on-surface-variant px-6 py-2.5 rounded-full font-label-md text-label-md shadow-sm hover:shadow-md border border-surface-variant transition-all duration-300">Sleep</button>
+<button class="bg-surface-container-lowest text-on-surface-variant px-6 py-2.5 rounded-full font-label-md text-label-md shadow-sm hover:shadow-md border border-surface-variant transition-all duration-300">Focus</button>
+</div>
+<!-- Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Featured Hero Video (Spans 8 cols) -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-[24px] p-lg bento-shadow bento-shadow-hover transition-all duration-300 cursor-pointer group flex flex-col justify-between h-[400px] relative overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A serene woman meditating by a calm lake at sunrise, soft warm lighting, cinematic depth of field, high-end lifestyle photography promoting mental wellness, gentle green and warm gold tones." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAoHllBJpaMAMXC_dsurmdR8mlzuYrLpkK5_lQ29sNpLUu-yaYN-HstyLYH8NEoH89fws6twyzz3wp8WX1-5WF3kStrXwZYFQ3oOsLrf2zGA_2Xw_zkHg5IANYvuSv9AJI-7JMK81l2Q2h_lQBnOLcY47v7s6Pr7s0YQLZfS5yujIXa5XRattzbWBoDshs4UgZ4R6TcCnheTzEeX8wWUP5XKwqLu3xNWNd6YAMekrzbT96ryKVNcWYf')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="relative z-10 flex justify-between items-start">
+<span class="bg-primary-container text-white px-3 py-1 rounded-full font-label-sm text-label-sm backdrop-blur-md bg-opacity-90">Featured</span>
+<button class="h-12 w-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white hover:bg-white/40 transition-colors">
+<span class="material-symbols-outlined" data-icon="bookmark">bookmark</span>
+</button>
+</div>
+<div class="relative z-10 flex items-end gap-6">
+<button class="h-16 w-16 bg-primary-container rounded-full flex items-center justify-center text-white shadow-lg hover:scale-110 transition-transform flex-shrink-0">
+<span class="material-symbols-outlined text-[32px] ml-1" data-icon="play_arrow">play_arrow</span>
+</button>
+<div>
+<h2 class="font-headline-md text-headline-md text-white mb-2 group-hover:text-primary-fixed transition-colors">5 Quick Ways to Calm Anxiety</h2>
+<div class="flex items-center gap-4 text-white/80 font-label-sm text-label-sm">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px]" data-icon="schedule">schedule</span> 4 min</span>
+<span class="w-1 h-1 bg-white/50 rounded-full"></span>
+<span>Guided Practice</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Side Card 1 (Spans 4 cols) -->
+<div class="md:col-span-4 bg-surface-container-lowest rounded-[24px] p-lg bento-shadow bento-shadow-hover transition-all duration-300 cursor-pointer group flex flex-col justify-between h-[400px]">
+<div class="h-[200px] rounded-[16px] overflow-hidden relative mb-4">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Abstract soft pastel gradient artwork, fluid shapes blending mint green and soft lavender, conveying deep sleep and tranquility, modern digital art style, smooth textures." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBXupLbbrv9c65D_6co2LzTZ1Nw-veVdC_lxhMbpydX5PfxznE468FgDrGNvJJsF5Eqfa0pjq54vlm6joguWmNPHbwLJL_u4srWIFNnzILnDBY_cPfqYySfeFumzGMctO9SizNMtC_DfjLziPwz5nOcL27y1iX7tn1nlUz08jcAdpqQAiMiTrPffCWVBK0Q7kyiUC3wnE1zBkQeUQr-bURjpIm6UQIO6_hPaNakRBe7-tpjCbz1V2dH')"></div>
+<div class="absolute bottom-3 right-3 bg-black/60 backdrop-blur-md px-2 py-1 rounded-md text-white font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" data-icon="schedule">schedule</span> 15 min
+                     </div>
+</div>
+<div class="flex flex-col flex-grow justify-between">
+<div>
+<span class="text-primary-container font-label-sm text-label-sm uppercase tracking-wider mb-2 block">Sleep</span>
+<h3 class="font-headline-md text-[20px] leading-tight text-on-surface mb-2 group-hover:text-primary-container transition-colors">Deep Sleep Body Scan</h3>
+<p class="font-body-md text-label-md text-on-surface-variant line-clamp-2">Release physical tension and prepare your body for a restful night.</p>
+</div>
+<div class="flex justify-between items-center mt-4 pt-4 border-t border-surface-variant">
+<span class="font-label-md text-label-md text-outline">Dr. Sarah Jenkins</span>
+<span class="material-symbols-outlined text-outline group-hover:text-primary-container transition-colors" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Bottom Cards Row -->
+<div class="md:col-span-4 bg-surface-container-lowest rounded-[24px] p-lg bento-shadow bento-shadow-hover transition-all duration-300 cursor-pointer group">
+<div class="flex items-center gap-4 mb-4">
+<div class="h-16 w-16 rounded-[16px] overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Close up of hands resting gently on knees in a meditation pose, soft natural window light, mindful and grounded aesthetic, minimal background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_H0PapeKyhRZGu6x7Y13Z1tLnUht7Q5IAtySpQs0hpjgTUD5z7eXOx8SpWM59kiWMVdnYMv7AK1MtsUXY9rlnVuMiGvKPu8atCsGuYxg1vqo9J9BI54rnLfs8jVxIzgmyDLbN5BH3rvuRDuQKY92fKnlt79wSTtDPUvLUFmzW1lQg5DgyNMLydn49gCrHYyH8OxwRchzwHLw34klDk9Nwyy97J4eCIUqiW3l5B-gu9P-htn9pD9U8"/>
+</div>
+<div>
+<span class="chip px-2 py-0.5 rounded-md font-label-sm text-[10px] mb-1 inline-block">Meditation</span>
+<h4 class="font-label-md text-label-md text-on-surface group-hover:text-primary-container line-clamp-1">Morning Intention Setting</h4>
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1 mt-1"><span class="material-symbols-outlined text-[14px]" data-icon="schedule">schedule</span> 10 min</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 bg-surface-container-lowest rounded-[24px] p-lg bento-shadow bento-shadow-hover transition-all duration-300 cursor-pointer group">
+<div class="flex items-center gap-4 mb-4">
+<div class="h-16 w-16 rounded-[16px] overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="A macro shot of green tea leaves steeping in a clear glass cup, steam rising, suggesting focus and gentle energy, soft natural lighting, clean aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNs8iAwWVN2FVw-wB23JpJEnUh5GlY8DN4SbWT62fojdOZEFohLPkaK3vns8J6-2tXjryyH7vd8zCiKUdCTAkqaBFjmcF7px4lxWaaro3kuT_Vk-uoYid5C7oZW4pLFissKbAJS_0hF79YcKZ7g4l_40RpJ4G8rN9L6in_DpxzJaoFWwzCkjk3gzX6Q9Xd5nhirxkdAmAYGegxWtoK_XtCqpMnx4nawjudvOmwqr8OELQP1h5fLxeb"/>
+</div>
+<div>
+<span class="bg-[#F0FAF4] text-primary px-2 py-0.5 rounded-md font-label-sm text-[10px] mb-1 inline-block">Focus</span>
+<h4 class="font-label-md text-label-md text-on-surface group-hover:text-primary-container line-clamp-1">Mid-Day Reset</h4>
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1 mt-1"><span class="material-symbols-outlined text-[14px]" data-icon="schedule">schedule</span> 5 min</span>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 bg-surface-container-lowest rounded-[24px] p-lg bento-shadow bento-shadow-hover transition-all duration-300 cursor-pointer group">
+<div class="flex items-center gap-4 mb-4">
+<div class="h-16 w-16 rounded-[16px] overflow-hidden flex-shrink-0">
+<img class="w-full h-full object-cover" data-alt="Abstract representation of breathing, soft expanding concentric circles in muted sage and cream colors, conveying rhythm and calm, smooth gradient art." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAolatv4SLoJhGyce8xi17GOyQcIhGr-xNRsx9hMZzQFMs--QCnAlFe5WAo7WBHmqgbKMbasvOJDrcT_S8XP1IMEum40qYgRpnDoTnEN_H0K6zIvwjKxd20M3RrlVc-YVoCt5Tdh86G6PBwfw1-hoFNu5Rfryd63xSK6OW6TfZVyW3wmI2PKpGXxoZWXmPZEtF8dc4eqAJO9BVDYd2QdnXn4syJknIiac44FBX-sgjPGhUiivLq3yE1"/>
+</div>
+<div>
+<span class="bg-[#ffdad6] text-[#ba1a1a] px-2 py-0.5 rounded-md font-label-sm text-[10px] mb-1 inline-block">Stress</span>
+<h4 class="font-label-md text-label-md text-on-surface group-hover:text-primary-container line-clamp-1">Box Breathing Basics</h4>
+<span class="font-label-sm text-label-sm text-outline flex items-center gap-1 mt-1"><span class="material-symbols-outlined text-[14px]" data-icon="schedule">schedule</span> 3 min</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-xl px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-lg bg-surface-container-low rounded-t-[40px] mt-auto">
+<div class="md:col-span-1">
+<div class="flex items-center gap-3 mb-6">
+<img alt="ZenMitra Logo" class="h-8 w-8 rounded-md object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbIAAwGkSPRiEcMvQtaS9dElJleGDsLS-cYn87wCjT1anvMb6mUmK0lJ-pAQJsFOBlRf8gL4XfhaJjZYR3LP77Dlhnjad7wAkWi3DZ7Lrvvwte9jgevQScpoc7Ruq0tXMTUaBfH0hW8v3e8xcGCf8kyWPFk_jHEKF9bbqpkMTBDarQ62gnnbiA9TUYqRs0YfJJvnXW2fwqpRfB8FvCSgV0NNcOaF16s5wumMf9-cNPF8LZowEHPTt_"/>
+<span class="font-headline-md text-[20px] font-bold text-primary">ZenMitra</span>
+</div>
+<p class="font-body-md text-label-sm text-on-surface-variant mb-6 leading-relaxed max-w-xs">Your Digital Breathing Space. Creating calm, focused, and healthier minds through accessible daily practices.</p>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-label-md text-on-surface mb-2">Platform</h4>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">AI Support</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Sessions</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Music</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-label-md text-on-surface mb-2">Resources</h4>
+<a class="font-body-md text-body-md text-primary font-semibold hover:text-primary transition-colors duration-200" href="#">Video Library</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Articles</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Community</a>
+</div>
+<div class="flex flex-col gap-3">
+<h4 class="font-label-md text-label-md text-on-surface mb-2">Support</h4>
+<a class="font-body-md text-body-md text-error flex items-center gap-2 hover:opacity-80 transition-opacity" href="#"><span class="material-symbols-outlined text-[20px]" data-icon="emergency">emergency</span> Emergency Contact</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Help Center</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Privacy Policy</a>
+</div>
+<div class="col-span-1 md:col-span-4 mt-8 pt-8 border-t border-surface-variant text-center md:text-left">
+<p class="font-body-md text-label-sm text-outline">© 2024 ZenMitra. Your Digital Breathing Space.</p>
+</div>
+</footer>
+</body></html>

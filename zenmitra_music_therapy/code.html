@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ZenMitra - Music Therapy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#6d7a70",
+                        "tertiary-fixed": "#ffdbcb",
+                        "secondary-fixed-dim": "#7ad9a4",
+                        "inverse-surface": "#27332d",
+                        "surface-dim": "#d0ddd4",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#deece2",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#96f6bf",
+                        "surface-container-highest": "#d8e6dd",
+                        "on-tertiary-container": "#4b3328",
+                        "tertiary-fixed-dim": "#e3bfaf",
+                        "on-primary-container": "#004226",
+                        "surface-tint": "#006d42",
+                        "surface": "#effdf3",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#d8e6dd",
+                        "surface-container": "#e3f1e8",
+                        "primary-container": "#39b77a",
+                        "secondary": "#006d44",
+                        "on-secondary-container": "#007147",
+                        "tertiary": "#74584b",
+                        "inverse-primary": "#64dd9c",
+                        "primary-fixed": "#81fab6",
+                        "on-surface": "#121e19",
+                        "on-tertiary-fixed": "#2a170d",
+                        "secondary-container": "#93f3bc",
+                        "on-primary-fixed": "#002111",
+                        "surface-bright": "#effdf3",
+                        "primary": "#006d42",
+                        "background": "#effdf3",
+                        "inverse-on-surface": "#e6f4eb",
+                        "on-tertiary-fixed-variant": "#5a4135",
+                        "on-secondary-fixed-variant": "#005232",
+                        "outline-variant": "#bccabe",
+                        "on-primary-fixed-variant": "#005231",
+                        "on-background": "#121e19",
+                        "on-surface-variant": "#3d4a41",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "surface-container-low": "#e9f7ee",
+                        "primary-fixed-dim": "#64dd9c",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#bd9b8c",
+                        "on-secondary-fixed": "#002111"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "2xl": "1.5rem",
+                        "3xl": "2rem"
+                    },
+                    "spacing": {
+                        "section": "64px",
+                        "lg": "24px",
+                        "xs": "4px",
+                        "xl": "40px",
+                        "gutter": "20px",
+                        "sm": "8px",
+                        "md": "16px",
+                        "margin-mobile": "20px",
+                        "margin-desktop": "80px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "60px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .bento-shadow { box-shadow: 0 8px 30px rgba(35, 70, 50, 0.06); }
+        .hover-scale { transition: transform 0.3s ease-out; }
+        .hover-scale:hover { transform: scale(1.02); }
+        .hover-lift { transition: transform 0.3s ease-out, box-shadow 0.3s ease-out; }
+        .hover-lift:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(35, 70, 50, 0.1); }
+        
+        /* Custom scrollbar for horizontal lists */
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 bg-surface/80 backdrop-blur-md shadow-[0_8px_30px_rgba(35,70,50,0.06)] transition-all duration-300 ease-out active:scale-95">
+<div class="flex items-center gap-md">
+<img alt="ZenMitra" class="h-10 w-10 object-contain rounded-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbIAAwGkSPRiEcMvQtaS9dElJleGDsLS-cYn87wCjT1anvMb6mUmK0lJ-pAQJsFOBlRf8gL4XfhaJjZYR3LP77Dlhnjad7wAkWi3DZ7Lrvvwte9jgevQScpoc7Ruq0tXMTUaBfH0hW8v3e8xcGCf8kyWPFk_jHEKF9bbqpkMTBDarQ62gnnbiA9TUYqRs0YfJJvnXW2fwqpRfB8FvCSgV0NNcOaF16s5wumMf9-cNPF8LZowEHPTt_"/>
+<span class="font-headline-md text-headline-md font-bold text-primary hidden sm:block">ZenMitra</span>
+</div>
+<nav class="hidden md:flex gap-lg">
+<a class="text-on-surface-variant hover:text-primary hover:scale-[1.02] transition-transform duration-300 ease-out font-body-md text-body-md" href="#">AI Support</a>
+<a class="text-on-surface-variant hover:text-primary hover:scale-[1.02] transition-transform duration-300 ease-out font-body-md text-body-md" href="#">Sessions</a>
+<a class="text-primary font-bold border-b-2 border-primary hover:scale-[1.02] transition-transform duration-300 ease-out font-body-md text-body-md" href="#">Music</a>
+<a class="text-on-surface-variant hover:text-primary hover:scale-[1.02] transition-transform duration-300 ease-out font-body-md text-body-md" href="#">Resources</a>
+<a class="text-on-surface-variant hover:text-primary hover:scale-[1.02] transition-transform duration-300 ease-out font-body-md text-body-md" href="#">Mood</a>
+</nav>
+<div class="flex items-center gap-md">
+<div class="hidden sm:flex gap-sm">
+<button class="p-2 text-on-surface-variant hover:text-primary hover:bg-surface-variant rounded-full transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">language</span>
+</button>
+<button class="p-2 text-error hover:bg-error-container rounded-full transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">emergency_home</span>
+</button>
+</div>
+<button class="hidden md:block px-4 py-2 font-label-md text-label-md text-primary bg-surface-container hover:bg-surface-variant rounded-[14px] transition-colors">Sign In</button>
+<button class="px-4 py-2 font-label-md text-label-md text-on-primary bg-primary-container hover:bg-primary rounded-[14px] transition-colors shadow-sm">Get Started</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow pt-24 pb-section px-margin-mobile md:px-margin-desktop space-y-section">
+<!-- Hero Section -->
+<section class="text-center pt-xl">
+<h1 class="font-display-lg text-display-lg text-on-background mb-sm">Find your calm through sound.</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Immerse yourself in therapeutic soundscapes designed to elevate your mood, improve focus, and promote deep relaxation.</p>
+</section>
+<!-- Featured Player -->
+<section class="w-full max-w-4xl mx-auto bg-surface-container-lowest rounded-3xl bento-shadow p-lg md:p-xl flex flex-col md:flex-row items-center gap-xl hover-lift relative overflow-hidden">
+<!-- Decorative background element -->
+<div class="absolute -top-20 -right-20 w-64 h-64 bg-primary-container opacity-5 rounded-full blur-3xl pointer-events-none"></div>
+<div class="w-full md:w-1/3 aspect-square rounded-2xl overflow-hidden relative shadow-md flex-shrink-0 group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A serene, abstract digital artwork representing evening calm. Soft, flowing gradients of warm sunset orange, deep twilight purple, and gentle indigo. The style is modern, minimalist, and soothing, resembling slow-moving clouds or calm water reflections, perfectly suited for a light-mode mental wellness app aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd7i3zZP2-J8iu0PixuVaaRICcQPUGswOxLGQ7FhR5nxu-LfLb_sf9ut9JTruCsD5wEOvWEjFTFU5z1sklmx_ly9J6wsxsdf01IJrJkSnxnC14pNkUgLeB62GvYKtkSns4UaO4jFHBu6KE5guXgHKTPA519zwIOIW_x8I29kVyzA5tiULhl7NCv2r3eijy09oW65Sc-2Pda6pL6ZGej87fNYNvapBxNPG5HWlhANCNmG7P6aJS3Rut"/>
+<div class="absolute inset-0 bg-black/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="w-16 h-16 bg-surface-container-lowest/90 backdrop-blur rounded-full flex items-center justify-center text-primary shadow-lg hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="w-full flex flex-col justify-center flex-grow">
+<div class="flex justify-between items-start mb-2">
+<div>
+<span class="inline-block px-3 py-1 bg-surface-container text-on-surface-variant font-label-sm text-label-sm rounded-full mb-2">Featured</span>
+<h2 class="font-headline-lg text-headline-lg text-on-background">Evening Calm</h2>
+<p class="font-body-lg text-body-lg text-primary-container">Raga Yaman • Indian Classical Therapy</p>
+</div>
+<button class="p-3 bg-surface-container hover:bg-surface-variant text-on-surface-variant hover:text-error rounded-full transition-colors group">
+<span class="material-symbols-outlined group-hover:hidden">favorite</span>
+<span class="material-symbols-outlined hidden group-hover:block" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+</div>
+<div class="mt-lg">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant mb-sm">
+<span>1:24</span>
+<span>12:45</span>
+</div>
+<!-- Progress Bar -->
+<div class="h-2 w-full bg-surface-container rounded-full overflow-hidden cursor-pointer">
+<div class="h-full bg-primary-container w-[15%] rounded-full relative">
+<div class="absolute right-0 top-1/2 -translate-y-1/2 w-4 h-4 bg-surface-container-lowest shadow-sm rounded-full scale-0 group-hover:scale-100 transition-transform"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-center gap-md mt-lg">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">shuffle</span></button>
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">skip_previous</span></button>
+<button class="w-14 h-14 bg-primary-container text-on-primary rounded-full flex items-center justify-center shadow-md hover:bg-primary transition-colors hover:scale-105 active:scale-95">
+<span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">skip_next</span></button>
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">repeat</span></button>
+</div>
+</div>
+</section>
+<!-- Categories -->
+<section class="w-full">
+<div class="flex overflow-x-auto hide-scrollbar gap-sm pb-4 -mx-margin-mobile px-margin-mobile md:mx-0 md:px-0 md:flex-wrap md:justify-center">
+<button class="flex-shrink-0 px-6 py-3 rounded-full bg-primary-container text-on-primary font-label-md text-label-md shadow-sm transition-all">Relax</button>
+<button class="flex-shrink-0 px-6 py-3 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface-variant font-label-md text-label-md transition-all border border-transparent hover:border-outline-variant">Sleep</button>
+<button class="flex-shrink-0 px-6 py-3 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface-variant font-label-md text-label-md transition-all border border-transparent hover:border-outline-variant">Focus</button>
+<button class="flex-shrink-0 px-6 py-3 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface-variant font-label-md text-label-md transition-all border border-transparent hover:border-outline-variant">Morning</button>
+<button class="flex-shrink-0 px-6 py-3 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface-variant font-label-md text-label-md transition-all border border-transparent hover:border-outline-variant">Meditation</button>
+<button class="flex-shrink-0 px-6 py-3 rounded-full bg-surface-container hover:bg-surface-variant text-on-surface-variant font-label-md text-label-md transition-all border border-transparent hover:border-outline-variant">Emotional Reset</button>
+</div>
+</section>
+<!-- Bento Music Cards -->
+<section>
+<div class="flex justify-between items-end mb-lg">
+<h3 class="font-headline-md text-headline-md text-on-background">Curated for You</h3>
+<a class="font-label-md text-label-md text-primary-container hover:text-primary transition-colors flex items-center" href="#">View All <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span></a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-lg">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-2xl bento-shadow p-4 hover-lift group cursor-pointer flex flex-col h-full">
+<div class="aspect-square rounded-xl overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Deep blue and silver minimalist abstract art representing deep sleep. Soft, undulating waves and gentle cosmic speckles evoking a peaceful night sky. Clean, light-mode friendly rendering with a focus on tranquility and restorative rest." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3k5-2QQ4MR1lbQF7E_Cuj0LTspVjUfJcPHnYdlR4Tvfk6afVPVRG06nzwFP658ZHjyrvvImhPuPJZUt7t58q2JMVy7pYIPJPkwHWbg_PPov8yHICUtdV3T1oVpXDpURsUdv09Ofx7a0p_r1qvq8PCAGO74LOxvEMPNkFCzzsOyaXHQ-x1-SIkMuFJ9ss_xr_7VMGGEhnJi0JR4N3Bp9ow6mCADO-UNgVAqSfJf_N3uTNx4ZyF7cxV"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-surface-container-lowest text-4xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="absolute top-2 right-2 bg-surface-container-lowest/80 backdrop-blur px-2 py-1 rounded text-xs font-medium text-on-surface">45m</div>
+</div>
+<div class="flex-grow flex flex-col justify-between">
+<div>
+<h4 class="font-label-md text-label-md text-on-background mb-1">Deep Sleep</h4>
+<p class="font-body-sm text-sm text-on-surface-variant line-clamp-2">Binaural beats for delta brainwave entrainment.</p>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-2xl bento-shadow p-4 hover-lift group cursor-pointer flex flex-col h-full">
+<div class="aspect-square rounded-xl overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Crisp, energetic abstract art for focus flow. Clean geometric lines blending with soft organic curves in shades of light mint green, bright white, and subtle yellow accents. Minimalist, modern light-mode style suggesting clarity, concentration, and mental flow." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDodQf3h_6SMciJYFEcEdw3iunELRCQUDt2dviZOt5mAhKWFFwrIgYKdTVp9jqFimE36u5HUfzNk03hvey-YthWQOoCEWBY7mAxaKoc7dqwYHjtMiqEcBJaJRvVox5m28AZ2pW4DBfKW6w2q43sbK_q95OoDfkyOgX5XSR51PUNGt_-nSHfVUT6CqRmHveKyy9o98zuduVYp7euaPmXVUeiktlHkn49K0uKUeTVDZ_1YtPYiN0Nyd_6"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-surface-container-lowest text-4xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="absolute top-2 right-2 bg-surface-container-lowest/80 backdrop-blur px-2 py-1 rounded text-xs font-medium text-on-surface">90m</div>
+</div>
+<div class="flex-grow flex flex-col justify-between">
+<div>
+<h4 class="font-label-md text-label-md text-on-background mb-1">Focus Flow</h4>
+<p class="font-body-sm text-sm text-on-surface-variant line-clamp-2">Ambient lo-fi mixed with nature sounds for deep work.</p>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-2xl bento-shadow p-4 hover-lift group cursor-pointer flex flex-col h-full">
+<div class="aspect-square rounded-xl overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Warm, uplifting abstract art for morning raga. Gentle hues of sunrise peach, soft yellow, and light misty gray. Soft watercolor-like textures blending seamlessly, creating a fresh, hopeful, and serene atmosphere for a modern mental wellness app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFbBd9nOf19ubWhEM5Ixkknllty2YIrtab9vW0dFLQ-ykG7CsvJOs5hNywDxonscLcY1oLu8N9UcCOC_3RKmGJeCACtFLXRM6u53iynz6PXcu-U43TXodT5hbxEPUMxffMptt-dpbKXJlIC_ALLnhboALQq0-oDHND3-Y-IsrWw4ieFqRw0SytTJQ5ks1L_a2YDezmYrVDpHDKdjd3G3RRgIAAh5FLudbByeLiel60lQc3IHaddtkA"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-surface-container-lowest text-4xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="absolute top-2 right-2 bg-surface-container-lowest/80 backdrop-blur px-2 py-1 rounded text-xs font-medium text-on-surface">30m</div>
+</div>
+<div class="flex-grow flex flex-col justify-between">
+<div>
+<h4 class="font-label-md text-label-md text-on-background mb-1">Morning Raga</h4>
+<p class="font-body-sm text-sm text-on-surface-variant line-clamp-2">Energizing sitar melodies to start your day mindfully.</p>
+</div>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest rounded-2xl bento-shadow p-4 hover-lift group cursor-pointer flex flex-col h-full">
+<div class="aspect-square rounded-xl overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Ethereal, calming abstract art for inner peace. Very pale mint green, soft lavender, and pristine white tones. Soft circular motifs resembling ripples in a still pond. Clean, minimalist light-mode aesthetic promoting centeredness and calm." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm1mw1M6VZkSTjvwI8t_ddziIoCgUAaGBXeA10NVXUb2VawE2P30ylZ7d0XXaMidUjLCVDecHM1QDaXjGhxDedFlBrdz9hs_jpKG13zl549QPvzfidxyjLH1M-0zzdEmdzqCEhCau6HA_nFfWZabJTQVuDBr3Q9nYIBEfjp1hwbQWCrE7fwxDds4EIUORcgVseJC9Ae2cPRqbHooKf4CGqSD51wipuA4UQVtOHUnoSpuVKrGEuBS43"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-surface-container-lowest text-4xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+<div class="absolute top-2 right-2 bg-surface-container-lowest/80 backdrop-blur px-2 py-1 rounded text-xs font-medium text-on-surface">60m</div>
+</div>
+<div class="flex-grow flex flex-col justify-between">
+<div>
+<h4 class="font-label-md text-label-md text-on-background mb-1">Inner Peace</h4>
+<p class="font-body-sm text-sm text-on-surface-variant line-clamp-2">Tibetan singing bowls and gentle chimes.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Solfeggio Frequencies Section -->
+<section class="bg-surface-container-low rounded-3xl p-lg md:p-xl mt-xl relative overflow-hidden">
+<!-- Decorative elements -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-surface-container opacity-50 rounded-bl-full pointer-events-none"></div>
+<div class="absolute bottom-0 left-0 w-48 h-48 bg-primary-container opacity-5 rounded-tr-full pointer-events-none"></div>
+<div class="relative z-10">
+<div class="mb-lg">
+<h3 class="font-headline-md text-headline-md text-on-background">Healing Frequencies</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-2xl">Explore Solfeggio frequencies believed to promote profound physical and mental healing.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-md">
+<!-- Freq 1 -->
+<button class="bg-surface-container-lowest rounded-xl p-md flex items-center gap-md bento-shadow hover-scale text-left group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary transition-colors">waves</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-background">174 Hz</div>
+<div class="font-body-sm text-sm text-on-surface-variant">Deep Relaxation &amp; Pain Relief</div>
+</div>
+</button>
+<!-- Freq 2 -->
+<button class="bg-surface-container-lowest rounded-xl p-md flex items-center gap-md bento-shadow hover-scale text-left group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary transition-colors">all_inclusive</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-background">396 Hz</div>
+<div class="font-body-sm text-sm text-on-surface-variant">Liberating Guilt &amp; Fear</div>
+</div>
+</button>
+<!-- Freq 3 -->
+<button class="bg-surface-container-lowest rounded-xl p-md flex items-center gap-md bento-shadow hover-scale text-left group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary transition-colors">healing</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-background">528 Hz</div>
+<div class="font-body-sm text-sm text-on-surface-variant">DNA Repair &amp; Miracles</div>
+</div>
+</button>
+<!-- Freq 4 -->
+<button class="bg-surface-container-lowest rounded-xl p-md flex items-center gap-md bento-shadow hover-scale text-left group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary transition-colors">favorite_border</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-background">639 Hz</div>
+<div class="font-body-sm text-sm text-on-surface-variant">Connecting &amp; Relationships</div>
+</div>
+</button>
+<!-- Freq 5 -->
+<button class="bg-surface-container-lowest rounded-xl p-md flex items-center gap-md bento-shadow hover-scale text-left group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary transition-colors">psychology</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-background">741 Hz</div>
+<div class="font-body-sm text-sm text-on-surface-variant">Intuition &amp; Awakening</div>
+</div>
+</button>
+<!-- Freq 6 -->
+<button class="bg-surface-container-lowest rounded-xl p-md flex items-center gap-md bento-shadow hover-scale text-left group">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center group-hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary transition-colors">self_improvement</span>
+</div>
+<div>
+<div class="font-label-md text-label-md text-on-background">852 Hz</div>
+<div class="font-body-sm text-sm text-on-surface-variant">Return to Spiritual Order</div>
+</div>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-xl px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-lg bg-surface-container-low dark:bg-inverse-surface rounded-t-[40px] flat no shadows mt-auto">
+<div class="col-span-1 md:col-span-1 flex flex-col items-start gap-4">
+<div class="flex items-center gap-sm">
+<img alt="ZenMitra" class="h-8 w-8 object-contain rounded-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbIAAwGkSPRiEcMvQtaS9dElJleGDsLS-cYn87wCjT1anvMb6mUmK0lJ-pAQJsFOBlRf8gL4XfhaJjZYR3LP77Dlhnjad7wAkWi3DZ7Lrvvwte9jgevQScpoc7Ruq0tXMTUaBfH0hW8v3e8xcGCf8kyWPFk_jHEKF9bbqpkMTBDarQ62gnnbiA9TUYqRs0YfJJvnXW2fwqpRfB8FvCSgV0NNcOaF16s5wumMf9-cNPF8LZowEHPTt_"/>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">ZenMitra</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant">© 2024 ZenMitra. Your Digital Breathing Space.</p>
+</div>
+<div class="col-span-1 flex flex-col gap-sm">
+<h4 class="font-label-md text-label-md text-primary font-semibold mb-2">Platform</h4>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors duration-200" href="#">AI Support</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors duration-200" href="#">Sessions</a>
+<a class="font-body-md text-body-md text-primary font-semibold hover:text-primary transition-colors duration-200" href="#">Music</a>
+</div>
+<div class="col-span-1 flex flex-col gap-sm">
+<h4 class="font-label-md text-label-md text-primary font-semibold mb-2">Resources</h4>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors duration-200" href="#">Articles</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors duration-200" href="#">Support</a>
+</div>
+<div class="col-span-1 flex flex-col gap-sm">
+<h4 class="font-label-md text-label-md text-primary font-semibold mb-2">Legal &amp; Help</h4>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors duration-200" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-error hover:opacity-80 transition-opacity font-semibold" href="#">Emergency Contact</a>
+</div>
+</footer>
+</body></html>
